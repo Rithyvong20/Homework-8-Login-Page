@@ -1,0 +1,32 @@
+<div class="login-container">
+
+    <h1>Login</h1>
+    <p class="subtitle">Access your profile page</p>
+
+    {{#if error}}
+        <div class="error-box">
+            {{error}}
+        </div>
+    {{/if}}
+
+    <form method="POST" action="/login" class="login-form">
+
+        <label>Username</label>
+        <input type="text" name="username" placeholder="Enter username" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <div class="demo-box">
+        <p><strong>Demo Accounts</strong></p>
+        <p>admin / password123</p>
+        <p>rithyvong / inf653homework8</p>
+    </div>
+
+    <a href="/toggle-theme" class="theme-link">Switch Theme</a>
+
+</div>

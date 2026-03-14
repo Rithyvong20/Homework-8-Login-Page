@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* LIGHT MODE */
+body.light {
+    background: #ffffff;
+    color: #333;
+}
+
+/* DARK MODE */
+body.dark {
+    background: #1e1e1e;
+    color: #eee;
+}
+
+.container {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+/* LOGIN */
+
+.login-container {
+    background: rgba(0, 0, 0, 0.04);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+body.dark .login-container {
+    background: #2a2a2a;
+}
+
+.login-container h1 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    margin-bottom: 20px;
+    opacity: 0.7;
+}
+
+.login-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+body.dark input {
+    background: #111;
+    color: white;
+    border: 1px solid #444;
+}
+
+.login-form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #007bff;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background: #0056b3;
+}
+
+.demo-box {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.error-box {
+    background: #ffdddd;
+    color: #a10000;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* PROFILE */
+
+.profile-card {
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.04);
+}
+
+body.dark .profile-card {
+    background: #2a2a2a;
+}
+
+.profile-pic {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.username {
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+.profile-icon{
+width:110px;
+height:110px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:0 auto 15px;
+font-size:42px;
+font-weight:bold;
+background:#1f6feb;
+color:white;
+}
+
+
+.profile-info p {
+    margin-bottom: 10px;
+}
+
+.profile-actions {
+    margin-top: 20px;
+}
+
+.profile-actions a {
+    margin: 0 10px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #007bff;
+}
+
+body.dark .profile-actions a {
+    color: #66b2ff;
+}
+
+.theme-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+}

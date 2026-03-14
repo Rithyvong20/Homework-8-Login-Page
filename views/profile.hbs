@@ -1,0 +1,22 @@
+<div class="profile-card">
+
+    {{#if user.image}}
+        <img src="{{user.image}}" class="profile-pic" alt="Profile Picture">
+    {{else}}
+        <div class="profile-icon">A</div>
+    {{/if}}
+    
+    <h1>{{user.fullName}}</h1>
+    <p class="username">@{{user.username}}</p>
+
+    <div class="profile-info">
+        <p><strong>Email:</strong> {{user.email}}</p>
+        <p><strong>Bio:</strong> {{user.bio}}</p>
+    </div>
+
+    <div class="profile-actions">
+        <a href="/toggle-theme">Switch Theme</a>
+        <a href="/logout">Logout</a>
+    </div>
+
+</div>
